@@ -29,9 +29,9 @@
       <section class="profile-band" aria-labelledby="name">
         <div class="identity">
           <a class="portrait" href="photos/index.html#street-portrait" aria-label="View the full portrait of Xiao Liu in Photos"><img src="assets/photos/street-portrait.jpg" fetchpriority="high" alt="Xiao Liu" width="960" height="1280"></a>
-          <h1 id="name">Xiao Liu <span class="han" lang="zh-Hans">刘晓</span></h1>
+          <h1 id="name">Xiao Liu</h1>
           <p class="role">Postdoctoral Research Associate</p>
-          <p class="affiliation"><a href="https://www.peese.org/members/">Cornell University</a></p>
+          <p class="affiliation">Cornell University</p>
           <ul class="profile-links" aria-label="Personal links">
             <li><a href="mailto:xl2372@cornell.edu">Email</a></li>
             <li><a href="https://scholar.google.com/citations?user=GDqbphkAAAAJ&amp;hl=en">Google Scholar</a></li>
@@ -40,7 +40,7 @@
           </ul>
         </div>
         <div class="profile-copy">
-          <p>I’m a postdoctoral research associate at Cornell University, where I work with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a> in the <a href="https://www.peese.org/members/">PEESE group</a>. Before Cornell, I was a postdoc with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a> at the University of Exeter. I finished my PhD in electrical engineering at the University of Sydney in 2025. My thesis passed without corrections, and I received Sydney’s Paulette Isabel Jones Career Development Award for Research Excellence. I earned my bachelor’s degree in electrical engineering at the University of Idaho in 2019, when I also made the Dean’s List.</p>
+          <p>I’m a postdoctoral research associate at Cornell University, where I work with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a> in the PEESE group. Before Cornell, I was a postdoc with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a> at the University of Exeter. I completed my PhD in electrical engineering at the University of Sydney in 2025 with <a href="https://profiles.sydney.edu.au/cuo.zhang">Dr. Cuo Zhang</a> and <a href="https://profiles.sydney.edu.au/jianguo.zhu">Prof. Jian Guo Zhu</a> (IEEE Fellow) as my advisers. My thesis passed without corrections, and I received Sydney’s Paulette Isabel Jones Career Development Award for Research Excellence. In 2019, I graduated from the University of Idaho with a BS in electrical engineering and made the Dean’s List.</p>
           <section class="research-interests" aria-labelledby="interests-title">
             <h2 id="interests-title">Research interests</h2>
             <p>I use multi-agent reinforcement learning and GPU-native simulators to study how AI agents can work together without violating the physical limits of a power grid. I also study the energy that AI itself needs, from the electricity data centers buy to the heat they can supply to their neighbors. My work on energy equity asks who pays for changes to the grid and who benefits.</p>
@@ -48,7 +48,12 @@
         </div>
       </section>
       <section class="home-section" id="research" aria-labelledby="feature-title">
-        <h2 id="feature-title">Current research</h2>
+        <div class="research-label"><h2 id="feature-title">Current research</h2>
+          <button hidden class="grid-motion" type="button" aria-label="Replay the animation of electricity reaching a data center and heat flowing to a greenhouse" title="Replay the grid animation">
+            <canvas width="480" height="164" aria-hidden="true"></canvas>
+            <span class="grid-play" aria-hidden="true"></span>
+          </button>
+        </div>
         <div class="section-content research-projects">
           <article id="self-evolving-ai">
             <h3><a href="research/self-evolving-ai/index.html">Self-evolving AI for power systems</a></h3>
@@ -127,7 +132,7 @@
           <h2 id="appointments-title">Appointments</h2>
           <dl class="timeline">
             <div><dt>Oct 2026 – present</dt><dd><h3>NRT Coordinator</h3><p>Cornell University, <a href="https://sustainability.ai.cornell.edu/people/#coordinator">NSF Research Traineeship on AI for Sustainability</a>.</p></dd></div>
-            <div><dt>Jul 2026 – present</dt><dd><h3>Postdoctoral Research Associate</h3><p>Cornell University, <a href="https://www.peese.org/members/">PEESE research group</a>, with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a>.</p></dd></div>
+            <div><dt>Jul 2026 – present</dt><dd><h3>Postdoctoral Research Associate</h3><p>Cornell University, PEESE research group, with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a>.</p></dd></div>
             <div><dt>Sep 2025 – Jun 2026</dt><dd><h3>Postdoctoral Research Associate</h3><p>University of Exeter, Department of Engineering. I led a work package on safe AI for energy systems with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a>.</p></dd></div>
           </dl>
         </section>
@@ -149,13 +154,14 @@
       </div>
       <section id="teaching" class="home-section" aria-labelledby="teaching-title">
         <h2 id="teaching-title">Teaching</h2>
-        <div class="section-content"><p>I helped build <a href="https://home.wiseeedu.com/en/">Wisee</a>, an AI tutor for power engineering courses. When students get stuck on a problem, Wisee helps them trace the difficulty back to a concept and practice that step. It’s used in courses at The Hong Kong Polytechnic University and Shanghai Jiao Tong University.</p></div>
+        <div class="section-content"><p>I’m the founder of <a href="https://home.wiseeedu.com/en/">Wisee</a>, a next-generation AI-powered education platform.</p></div>
       </section>
       <section id="contact" class="home-section" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <div class="section-content contact-info"><p><a href="mailto:xl2372@cornell.edu">xl2372@cornell.edu</a></p><p>Cornell University, Ithaca, NY</p></div>
       </section>
-    </div></main>
+    </div>
+    <script type="module" src="assets/grid-motion.js"></script></main>
       <footer><div class="shell footer-inner"><span>Xiao Liu <span aria-hidden="true">·</span> Cornell University</span><a href="#top">Back to top</a></div></footer>
     </body>
     </html>

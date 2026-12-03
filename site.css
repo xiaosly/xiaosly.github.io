@@ -25,7 +25,7 @@ body, h1, h2, h3, p, figure, ul, dl, dd { margin: 0; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: var(--blue); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: .17em; }
-a:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
 h1, h2, h3 { color: #25282b; }
 .shell { width: min(71rem, calc(100% - 5rem)); margin-inline: auto; }
 [id] { scroll-margin-top: 5.4rem; }
@@ -47,7 +47,6 @@ h1, h2, h3 { color: #25282b; }
 /* Frame the head and shoulders in the full-length street photograph. */
 .portrait img { position: absolute; top: 50%; left: 50%; width: 345%; max-width: none; height: auto; transform: translate(-52%, -81.5%); }
 .identity h1 { font-size: clamp(1.9rem, 2.8vw, 2.35rem); font-weight: 450; line-height: 1.22; }
-.han { font: 400 .47em/1.1 "Microsoft YaHei", sans-serif; color: var(--muted); white-space: nowrap; vertical-align: .13em; }
 .role { color: var(--muted); font-size: 1.02rem; margin-top: .2rem; }
 .affiliation { font-size: 1.03rem; }
 .profile-links { list-style: none; padding: 0; margin-top: .68rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem .85rem; font-size: .94rem; }
@@ -58,7 +57,13 @@ h1, h2, h3 { color: #25282b; }
 .research-interests p { margin-top: .25rem; font-size: 1rem; line-height: 1.55; }
 
 .home-section { align-items: start; padding-block: 1.85rem 1.95rem; border-top: 1px solid var(--rule); }
-.home-section > h2 { font-weight: 400; font-size: clamp(1.55rem, 2.7vw, 2.12rem); line-height: 1.23; }
+.home-section > h2, .research-label h2 { font-weight: 400; font-size: clamp(1.55rem, 2.7vw, 2.12rem); line-height: 1.23; }
+.grid-motion { position: relative; display: block; width: min(100%, 16rem); min-height: 2.75rem; margin-top: .75rem; padding: 0 1.1rem 0 0; border: 0; border-radius: .2rem; background: transparent; cursor: pointer; }
+.grid-motion[hidden] { display: none; }
+.grid-motion canvas { display: block; width: 100%; height: auto; aspect-ratio: 120 / 41; }
+.grid-play { position: absolute; bottom: 2%; right: 0; width: 1.05rem; height: 1.05rem; border: 1px solid #bac9d3; border-radius: 50%; }
+.grid-play::before { content: ""; display: block; width: 0; margin: .22rem 0 0 .34rem; border-block: .23rem solid transparent; border-left: .34rem solid #52738a; }
+.grid-motion:is(:hover,:focus-visible) .grid-play { border-color: var(--blue); }
 .section-content, .paper-copy { min-width: 0; }
 .research-projects { display: grid; gap: 2rem; }
 .research-projects h3 { font-size: 1.24rem; line-height: 1.35; font-weight: 500; }
@@ -157,7 +162,9 @@ footer { border-top: 1px solid var(--rule); }
   .profile-copy { font-size: 1.025rem; line-height: 1.56; }
   .photo-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "harbour" "lake" "portrait"; }
   .home-section { gap: .75rem; padding-block: 1.35rem 1.5rem; }
-  .home-section > h2 { font-size: 1.55rem; }
+  .home-section > h2, .research-label h2 { font-size: 1.55rem; }
+  .research-label { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem .65rem; }
+  .grid-motion { width: clamp(8rem, 33vw, 11.5rem); margin-top: 0; }
   .paper-list { gap: 1.35rem; }
 }
 @media (max-width: 30rem) {
@@ -172,7 +179,7 @@ footer { border-top: 1px solid var(--rule); }
   .article-head { padding-block: 1rem .85rem; }
 }
 @media print {
-  .mast, .skip, .backlink, footer { display: none; }
+  .mast, .skip, .backlink, .grid-motion, footer { display: none; }
   .shell, .article { width: 100%; }
   .paper-row, .figure-section, .timeline > div { break-inside: avoid; }
 }
