@@ -40,22 +40,23 @@
           </ul>
         </div>
         <div class="profile-copy">
-          <p>I’m a postdoctoral research associate at Cornell University, where I work with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a> in the PEESE group. Before Cornell, I was a postdoc with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a> at the University of Exeter. I completed my PhD in electrical engineering at the University of Sydney in 2025 with <a href="https://profiles.sydney.edu.au/cuo.zhang">Dr. Cuo Zhang</a> and <a href="https://profiles.sydney.edu.au/jianguo.zhu">Prof. Jian Guo Zhu</a> (IEEE Fellow) as my advisers. My thesis passed without corrections, and I received Sydney’s Paulette Isabel Jones Career Development Award for Research Excellence. In 2019, I graduated from the University of Idaho with a BS in electrical engineering and made the Dean’s List.</p>
+          <p>I’m a postdoctoral research associate at Cornell University, where I work with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a> in the <a href="https://www.peese.org/">PEESE group</a>. Before Cornell, I was a postdoc with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a> at the University of Exeter. I completed my PhD in electrical engineering at the University of Sydney in 2025 with <a href="https://profiles.sydney.edu.au/cuo.zhang">Dr. Cuo Zhang</a> and <a href="https://profiles.sydney.edu.au/jianguo.zhu">Prof. Jian Guo Zhu</a> (IEEE Fellow) as my advisers. My thesis passed without corrections, and I received Sydney’s Paulette Isabel Jones Career Development Award for Research Excellence. In 2019, I graduated from the University of Idaho with a BS in electrical engineering and made the Dean’s List.</p>
           <section class="research-interests" aria-labelledby="interests-title">
             <h2 id="interests-title">Research interests</h2>
-            <p>I use multi-agent reinforcement learning and GPU-native simulators to study how AI agents can work together without violating the physical limits of a power grid. I also study the energy that AI itself needs, from the electricity data centers buy to the heat they can supply to their neighbors. My work on energy equity asks who pays for changes to the grid and who benefits.</p>
+            <p>I study AI agents for engineering systems and the energy infrastructure that supports AI. My work on multi-agent reinforcement learning focuses on how virtual power plants coordinate and trade in electricity markets. I led the design of PowerZooJax, a GPU-native simulation suite for testing control policies against the physical limits of the grid.</p>
+            <p>At Cornell, I model where data centers could supply heat to greenhouses. I also study energy equity, including how peer-to-peer electricity markets could reduce energy poverty and how to identify households that conventional affordability measures overlook.</p>
           </section>
         </div>
       </section>
-      <section class="home-section" id="research" aria-labelledby="feature-title">
-        <div class="research-label"><h2 id="feature-title">Current research</h2>
-          <button hidden class="grid-motion" type="button" aria-label="Replay the animation of electricity reaching a data center and heat flowing to a greenhouse" title="Replay the grid animation">
-            <canvas width="480" height="164" aria-hidden="true"></canvas>
-            <span class="grid-play" aria-hidden="true"></span>
-          </button>
-        </div>
-        <div class="section-content research-projects">
-          <article id="self-evolving-ai">
+      <section class="home-section research-section" id="research" aria-labelledby="feature-title">
+        <div class="research-project" id="self-evolving-ai">
+          <div class="research-label"><h2 id="feature-title">Current research</h2>
+            <button hidden class="grid-motion" type="button" data-scene="agents" data-subject="AI agent workflow" aria-label="Play the AI agent workflow animation" title="Play the AI agent workflow animation">
+      <canvas width="480" height="164" aria-hidden="true"></canvas>
+      <span class="grid-play" aria-hidden="true"></span>
+    </button>
+          </div>
+          <article class="section-content">
             <h3><a href="research/self-evolving-ai/index.html">Self-evolving AI for power systems</a></h3>
             <p>We’re studying how grid operators can use the record of one decision to improve the next. In DeepGrid, we replay a storm on a model of the PJM grid and compare two plans for keeping the lights on.</p>
             <div class="paper-links"><a href="https://codeagent.gflab.org/">Project website</a><a href="research/self-evolving-ai/index.html#video-demo">Video demo</a></div>
@@ -64,7 +65,13 @@
               <figcaption>Figure 1. How agents and engineers work through a grid decision and review changes to the method. <a href="assets/self-evolving-ai-architecture.png">Full size</a></figcaption>
             </figure>
           </article>
-          <article>
+        </div>
+        <div class="research-project" id="data-center-heat">
+          <div class="research-label"><button hidden class="grid-motion" type="button" data-scene="heat" data-subject="data-center heat recovery" aria-label="Play the data-center heat recovery animation" title="Play the data-center heat recovery animation">
+      <canvas width="480" height="164" aria-hidden="true"></canvas>
+      <span class="grid-play" aria-hidden="true"></span>
+    </button></div>
+          <article class="section-content">
             <h3><a href="research/data-center-heat/index.html">Data-center heat for winter greenhouses</a></h3>
             <p>A data center needs cooling even in winter. We study where that heat could keep a nearby greenhouse warm enough to grow vegetables, and whether the savings could pay for the pipes.</p>
             <figure class="research-figure">
@@ -132,7 +139,7 @@
           <h2 id="appointments-title">Appointments</h2>
           <dl class="timeline">
             <div><dt>Oct 2026 – present</dt><dd><h3>NRT Coordinator</h3><p>Cornell University, <a href="https://sustainability.ai.cornell.edu/people/#coordinator">NSF Research Traineeship on AI for Sustainability</a>.</p></dd></div>
-            <div><dt>Jul 2026 – present</dt><dd><h3>Postdoctoral Research Associate</h3><p>Cornell University, PEESE research group, with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a>.</p></dd></div>
+            <div><dt>Jul 2026 – present</dt><dd><h3>Postdoctoral Research Associate</h3><p>Cornell University, <a href="https://www.peese.org/">PEESE research group</a>, with <a href="https://www.duffield.cornell.edu/people/fengqi-you/">Prof. Fengqi You</a>.</p></dd></div>
             <div><dt>Sep 2025 – Jun 2026</dt><dd><h3>Postdoctoral Research Associate</h3><p>University of Exeter, Department of Engineering. I led a work package on safe AI for energy systems with <a href="https://page.asglab.uk/members/#dr-dawei-qiu">Prof. Dawei Qiu</a>.</p></dd></div>
           </dl>
         </section>
