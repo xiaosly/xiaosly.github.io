@@ -43,8 +43,9 @@ h1, h2, h3 { color: #25282b; }
 .profile-band, .home-section { display: grid; grid-template-columns: var(--columns); gap: var(--gap); }
 .profile-band { align-items: center; padding-block: 1.55rem 1.5rem; }
 .identity { text-align: center; }
-.portrait { display: block; width: clamp(8.75rem, 14vw, 10.4rem); margin: 0 auto .6rem; border-radius: 50%; }
-.portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: inherit; }
+.portrait { display: block; position: relative; width: clamp(8.75rem, 14vw, 10.4rem); aspect-ratio: 1; margin: 0 auto .6rem; overflow: hidden; border-radius: 50%; }
+/* Frame the head and shoulders in the full-length street photograph. */
+.portrait img { position: absolute; top: 50%; left: 50%; width: 345%; max-width: none; height: auto; transform: translate(-52%, -81.5%); }
 .identity h1 { font-size: clamp(1.9rem, 2.8vw, 2.35rem); font-weight: 450; line-height: 1.22; }
 .han { font: 400 .47em/1.1 "Microsoft YaHei", sans-serif; color: var(--muted); white-space: nowrap; vertical-align: .13em; }
 .role { color: var(--muted); font-size: 1.02rem; margin-top: .2rem; }
@@ -52,17 +53,22 @@ h1, h2, h3 { color: #25282b; }
 .profile-links { list-style: none; padding: 0; margin-top: .68rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem .85rem; font-size: .94rem; }
 .profile-links a { padding-block: .24rem; }
 .profile-copy { max-width: 72ch; font-size: clamp(1.04rem, 1.45vw, 1.16rem); line-height: 1.63; }
-.profile-copy p + p { margin-top: .83rem; }
+.research-interests { margin-top: .82rem; }
+.research-interests h2 { font-size: 1.14rem; font-weight: 550; line-height: 1.4; }
+.research-interests p { margin-top: .25rem; font-size: 1rem; line-height: 1.55; }
 
 .home-section { align-items: start; padding-block: 1.85rem 1.95rem; border-top: 1px solid var(--rule); }
 .home-section > h2 { font-weight: 400; font-size: clamp(1.55rem, 2.7vw, 2.12rem); line-height: 1.23; }
 .section-content, .paper-copy { min-width: 0; }
-.section-content > h3 { font-size: 1.24rem; line-height: 1.35; font-weight: 500; }
-.section-content > h3 a, .paper-copy h3 a { display: block; }
-.section-content > h3 + p { margin-top: .32rem; max-width: 68ch; }
+.research-projects { display: grid; gap: 2rem; }
+.research-projects h3 { font-size: 1.24rem; line-height: 1.35; font-weight: 500; }
+.paper-copy h3 a { display: block; }
+.research-projects h3 + p { margin-top: .32rem; max-width: 68ch; }
 .research-figure { margin-top: .65rem; }
 .research-figure > a { display: block; }
 .research-figure img { width: 100%; }
+.grid-diagram { max-width: 41rem; margin-top: .95rem; }
+.grid-diagram > a { cursor: zoom-in; }
 .research-figure figcaption { color: var(--muted); font-size: .89rem; margin-top: .55rem; }
 .research-figure figcaption a { margin-left: .2em; }
 
@@ -110,7 +116,19 @@ footer { border-top: 1px solid var(--rule); }
 .figure-section figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: .45rem 1rem; margin-top: .6rem; font-size: .91rem; color: var(--muted); }
 .figure-section figcaption a { flex: none; }
 .study-text p + p { margin-top: .65rem; }
+.demo-player { width: 100%; height: auto; display: block; margin: .8rem 0 .4rem; background: #192028; }
+.demo-player + a { font-size: .91rem; }
 .source-line { margin: 1.65rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); }
+
+.photo-album { max-width: 57rem; padding-block: 1.7rem 2.5rem; }
+.photo-album h1 { margin: .7rem 0 1.15rem; font-size: 2rem; font-weight: 450; line-height: 1.2; }
+.photo-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); grid-template-areas: "harbour portrait" "lake portrait"; gap: 1rem 1.4rem; align-items: start; }
+.photo-grid #harbour-bridge { grid-area: harbour; }
+.photo-grid #lake-view { grid-area: lake; }
+.photo-grid #street-portrait { grid-area: portrait; }
+.photo-grid a { display: block; cursor: zoom-in; }
+.photo-grid img { width: 100%; height: auto; }
+.photo-grid figcaption { margin-top: .3rem; color: var(--muted); font-size: .91rem; }
 
 @media (max-width: 55rem) {
   :root { --columns: minmax(11.8rem, .78fr) minmax(0, 2fr); --gap: 1.75rem; }
@@ -137,7 +155,7 @@ footer { border-top: 1px solid var(--rule); }
   .role, .affiliation { font-size: .98rem; }
   .profile-links { margin-top: .43rem; gap: .25rem 1rem; }
   .profile-copy { font-size: 1.025rem; line-height: 1.56; }
-  .profile-copy p + p { margin-top: .6rem; }
+  .photo-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "harbour" "lake" "portrait"; }
   .home-section { gap: .75rem; padding-block: 1.35rem 1.5rem; }
   .home-section > h2 { font-size: 1.55rem; }
   .paper-list { gap: 1.35rem; }
