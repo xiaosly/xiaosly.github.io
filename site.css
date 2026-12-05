@@ -109,6 +109,8 @@ h1, h2, h3 { color: #25282b; }
 footer { border-top: 1px solid var(--rule); }
 .footer-inner { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-block: 1.05rem; font-size: .86rem; color: var(--muted); }
 .footer-inner span span { margin-inline: .18rem; }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1rem; }
+.footer-links a { white-space: nowrap; }
 
 .article { width: min(50rem, calc(100% - 5rem)); padding-block: 2rem 3rem; }
 .backlink, .article-meta, .author-note, .source-line { font-size: .91rem; }
